@@ -9,7 +9,6 @@
 
 * **I'm currently working on:** Data Analysis project
 * **I'm currently learning:** Java
-* **Fun fact:** I'm 
 
 ---
 
