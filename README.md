@@ -1,7 +1,6 @@
 # Hi, I'm Petr 👋
  
 Data Science & AI student at **Maastricht University** (Netherlands), focused on **machine learning and computer vision**.
-I like turning raw images into 3D geometry and building models from first principles.
  
 🔎 **Looking for a Summer 2027 internship in ML / Computer Vision.**
  
